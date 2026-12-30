@@ -33,7 +33,12 @@ Follow these steps to create an Alpaca account and obtain your API keys:
 ```plaintext
 git clone https://github.com/sourdoughbrett/Bot_Brie_Starter.git
 ```
----
+
+<p align="center">
+  <img src="./assets/images/Screenshot%202026-12-30%20113406.png"
+       alt="Project Demonstration"
+       width="900">
+</p>
 
 ## **1️⃣ Overview** 📣
 The Bot Brie Starter Boilerplate is a powerful, customizable trading framework designed to help you automate trading strategies using Alpaca’s API. This package supports:
